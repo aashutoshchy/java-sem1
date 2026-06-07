@@ -1,0 +1,8 @@
+*.class
+bin/
+out/
+
+.settings/
+.idea/
+.vscode/
+.metadata/
